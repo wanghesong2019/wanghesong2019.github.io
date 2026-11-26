@@ -233,3 +233,69 @@ main { max-width: var(--measure); margin: 0 auto; padding: 3rem 1.25rem 5rem; }
   * { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* —— 简历 —— */
+.cv { margin-top: 2rem; }
+
+.cv-head {
+  padding-bottom: 1.2rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--ink);
+}
+.cv-name { font-family: var(--serif); font-weight: 700; font-size: 2rem; color: var(--ink); letter-spacing: 0.02em; line-height: 1.2; }
+.cv-target { font-family: var(--mono); font-size: 0.82rem; color: var(--accent); margin-top: 0.4rem; }
+.cv-contact { display: flex; flex-wrap: wrap; row-gap: 0.2rem; margin-top: 0.7rem; font-family: var(--mono); font-size: 0.8rem; color: var(--faint); }
+.cv-contact .sep { color: var(--rule); margin: 0 0.5rem; }
+
+.cv-section { margin-bottom: 2rem; }
+.cv-section-title {
+  font-family: var(--serif); font-weight: 700; font-size: 1.15rem; color: var(--ink);
+  padding-bottom: 0.4rem; margin: 0 0 1rem;
+  border-bottom: 1px solid var(--rule); letter-spacing: 0.01em;
+}
+.cv-section-title .en { font-family: var(--mono); font-weight: 400; color: var(--faint); font-size: 0.78rem; margin-left: 0.5rem; letter-spacing: 0; }
+
+.cv-edu { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.4rem; }
+.cv-edu .left { color: var(--ink); }
+.cv-edu .school { color: var(--accent); font-weight: 600; }
+.cv-edu .degree { font-weight: 700; }
+.cv-edu .meta { font-family: var(--mono); font-size: 0.78rem; color: var(--faint); white-space: nowrap; }
+
+.cv-skill { margin-bottom: 0.5rem; color: var(--muted); }
+.cv-skill b { color: var(--ink); font-weight: 600; }
+
+.cv-job { margin-bottom: 1.4rem; }
+.cv-job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.cv-job-company { font-weight: 700; color: var(--ink); }
+.cv-job-company .role { color: var(--accent); font-weight: 600; margin-left: 0.3rem; }
+.cv-job-meta { font-family: var(--mono); font-size: 0.78rem; color: var(--faint); white-space: nowrap; }
+.cv-job ul { margin: 0.4rem 0 0 1.1rem; }
+.cv-job li { margin-bottom: 0.25rem; color: var(--muted); }
+.cv-job li b { color: var(--ink); font-weight: 600; }
+
+.cv-proj { margin-bottom: 1.5rem; }
+.cv-proj-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.cv-proj-name { font-weight: 700; color: var(--ink); }
+.cv-proj-meta { font-family: var(--mono); font-size: 0.78rem; color: var(--faint); white-space: nowrap; }
+.cv-proj-desc { margin-top: 0.3rem; color: var(--muted); }
+.cv-proj-desc b { color: var(--ink); font-weight: 600; }
+.cv-metric { color: var(--accent); font-weight: 600; }
+
+.cv-paper { margin-bottom: 0.3rem; color: var(--muted); }
+.cv-paper b { color: var(--ink); font-weight: 600; }
+.cv-paper .venue { color: var(--accent); font-weight: 600; }
+.cv-patent { margin: 0.2rem 0 0.4rem; padding-left: 1.2em; }
+.cv-patent li { margin-bottom: 0.2rem; color: var(--muted); }
+
+.cv code {
+  font-family: var(--mono);
+  background: var(--machine-bg);
+  border: 1px solid var(--machine-border);
+  padding: 0.08em 0.35em;
+  border-radius: 0;
+  font-size: 0.86em;
+}
+
+@media (max-width: 560px) {
+  .cv-edu, .cv-job-head, .cv-proj-head { flex-wrap: wrap; }
+}

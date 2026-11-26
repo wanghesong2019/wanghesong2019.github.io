@@ -5,13 +5,159 @@ import Base from '../layouts/Base.astro';
 <Base title="简历">
   <h1>简历</h1>
   <p>AI Agent / 大模型应用开发方向。</p>
-  <p>
-    <a class="btn primary" href="/resume.pdf" target="_blank" rel="noopener">下载 PDF</a>
-  </p>
 
-  <iframe
-    src="/resume.pdf"
-    title="简历预览"
-    style="width:100%;height:82vh;border:1px solid var(--rule);margin-top:1.5rem;background:#fff;"
-  />
+  <div class="cv">
+    <header class="cv-head">
+      <div class="cv-name">王贺松</div>
+      <div class="cv-target">求职意向：AI全栈开发</div>
+      <div class="cv-contact">
+        <span>电话18810901677</span><span class="sep">|</span>
+        <span>邮箱18810901677@163.com</span><span class="sep">|</span>
+        <span>出生日期 1990-11-14</span><span class="sep">|</span>
+        <span>个人网站 <a href="https://wanghesong2019.github.io/">wanghesong2019.github.io</a></span>
+      </div>
+    </header>
+
+    <!-- 教育经历 -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">教育经历<span class="en">Education</span></h2>
+      <div class="cv-edu">
+        <span class="left"><span class="school">中国科学院大学</span> · <span class="degree">应用数学 博士</span>（数学与系统科学研究院）</span>
+        <span class="meta">北京 · 2018.09 - 2021.06</span>
+      </div>
+      <div class="cv-edu">
+        <span class="left"><span class="school">中国科学院大学</span> · <span class="degree">应用数学 硕士</span>（数学与系统科学研究院）</span>
+        <span class="meta">北京 · 2016.09 - 2018.06</span>
+      </div>
+      <div class="cv-edu">
+        <span class="left"><span class="school">南阳师范学院</span> · <span class="degree">数学与应用数学 本科</span>（数学与统计学院）</span>
+        <span class="meta">南阳 · 2008.09 - 2012.06</span>
+      </div>
+    </section>
+
+    <!-- 个人技能 -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">个人技能<span class="en">Skills</span></h2>
+      <div class="cv-skill"><b>Agent 智能体开发与大模型网关工程：</b>具备 Agent 智能体开发经验（LangGraph 工作流编排、任务规划、自验证与自修正、工具调用治理），掌握 MCP 协议与 Function Calling、可组合护栏链编排；熟练使用 FastAPI 构建 LLM 网关与微服务，掌握多模型适配（OpenAI 兼容协议、阿里百炼、腾讯混元）、LiteLLM、事件驱动路由与 SSE 流式处理；熟悉 Docker/Docker-compose 容器化、Linux 环境部署与 CI/CD 流程。</div>
+      <div class="cv-skill"><b>RAG 检索增强与 Prompt / 上下文工程：</b>掌握 RAG 检索增强生成（向量库 Milvus/Chroma、混合检索 BM25、HNSW 索引优化），掌握 Prompt 工程（少样本/零样本/思维链 CoT、结构化输出）与上下文管理，支持多模态输入适配（文本/图片/音频/扫描件 OCR）。</div>
+      <div class="cv-skill"><b>LLM 安全评测与护栏（LLM-as-a-Judge）：</b>熟悉大模型安全测评（内容安全、数据隐私、偏见歧视、鲁棒性验证），掌握裁判模型与 LLM-as-a-Judge 自动评估机制、无状态化测评工作流；掌握可插拔安全护栏插件（提示词注入检测、内容合规审计、敏感数据泄露 DLP、恶意工具调用检测）、工具输出投毒的双向污点追踪阻断；了解 OWASP LLM Top 10 等 AI 安全风险类型。</div>
+      <div class="cv-skill"><b>数仓设计与数据治理：</b>掌握维度建模（星型/雪花模型），设计分层数仓（ODS/DWD/DWS/ADS）；熟练使用 HQL 完成数据清洗与 ETL，具备数据血缘追踪、数据质量监控与指标体系治理经验；熟练进行 HQL/SparkSQL 调优（分区分桶、谓词下推、数据倾斜处理）。</div>
+      <div class="cv-skill"><b>大数据计算引擎与实时链路（Hadoop / Spark / Flink）：</b>熟悉 Hadoop 生态（HDFS/YARN/Hive、MapReduce）、Spark/SparkSQL；掌握 Flink 流式计算（实时清洗、窗口聚合、时态表关联），能结合 Kafka 实现端到端精确一次（Exactly-Once）语义的实时数据链路。</div>
+    </section>
+
+    <!-- 工作经历 -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">工作经历<span class="en">Work Experience</span></h2>
+      <div class="cv-job">
+        <div class="cv-job-head">
+          <span class="cv-job-company">杭州高新区（滨江）区块链与数据安全研究院<span class="role">资深工程师</span></span>
+          <span class="cv-job-meta">杭州 · 2023.10 - 2026.10</span>
+        </div>
+        <ul>
+          <li><b>职责：</b>负责大模型安全产品线，主导大模型安全测评、AI 流量检测（旁路/串联）、多模型网关等安全产品的架构设计与核心研发，独立完成容器化部署与交付。</li>
+          <li><b>量化成果：</b>从 0 到 1 交付多个大模型安全产品并支撑业务上线；检测能力通过插件化架构实现旁路/串联两套形态复用；作为发明人产出安全方向专利 10 项。</li>
+        </ul>
+      </div>
+      <div class="cv-job">
+        <div class="cv-job-head">
+          <span class="cv-job-company">浙江大华技术股份有限公司<span class="role">大数据开发工程师</span></span>
+          <span class="cv-job-meta">杭州 · 2021.07 - 2023.09</span>
+        </div>
+        <ul>
+          <li><b>职责：</b>负责公安安防大数据方向的数仓建设与算法开发，参与人像聚档、驾乘数据等离线数仓与算法效果验证。</li>
+          <li><b>量化成果：</b>主导人像聚档搜档逻辑重构，搜档率从 0.5% 提升至 5%、计算耗时从 1.5 小时降至 20 分钟、落地 20+ 地市；参与开发多个省厅级公安安防离线数仓，作为发明人产出 8 篇大数据方向专利。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 项目经历 -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">项目经历<span class="en">Projects</span></h2>
+
+      <div class="cv-proj">
+        <div class="cv-proj-head"><span class="cv-proj-name">串联式大模型网关防火墙系统（AIGuard）</span><span class="cv-proj-meta">2026.04 - 2026.09</span></div>
+        <div class="cv-proj-desc"><b>个人职责：</b>网关核心链路的设计与主导开发，负责可组合护栏链编排、护栏链缓存、流式代理与 MCP 协议端点的落地；通过 adapter 适配层复用 ai-guardian-v2 插件系统，让旁路与串联两套系统共享一套检测能力。</div>
+        <div class="cv-proj-desc"><b>背景：</b>大模型业务方需要「进入模型前」的实时安全防护——LLM 对话、Agent 工具链、MCP 工具调用三类 AI 流量都要在请求到达模型前被拦截或改写，而旁路监测只能事后告警。</div>
+        <div class="cv-proj-desc"><b>方案：</b>「薄网关路由 + 插件化护栏」架构——网关零检测逻辑，通过 Sync Adapter 复用 ai-guardian-v2 插件系统；pre/post 双阶段可组合护栏链（position 分组 + priority 排序 + 串行/并行 + 快速熔断）；兼容 OpenAI API + MCP 协议端点（/v1/mcp）；LiteLLM 适配 OpenAI/阿里百炼/腾讯混元。</div>
+        <div class="cv-proj-desc"><b>难点 1：</b>可组合护栏链的编排——不同资产挂不同护栏、有 pre/post 之分、还可能被多配置重复引用。设计 position 分组 + priority 排序 + 串行/并行 + 快速熔断，按 (guardrail_id, position) 去重保留最高优先级。</div>
+        <div class="cv-proj-desc"><b>难点 2：</b>高并发下护栏链解析的延迟——每个请求都要「资产、流量配置、护栏条目、护栏」四表 JOIN。用 Redis 缓存解析后的护栏链（TTL + CRUD 主动失效 + SENTINEL 防穿透），从「四表 JOIN」降到「一次缓存读」。</div>
+        <div class="cv-proj-desc"><b>难点 3：</b>长网络 IO 期间的数据库锁竞争——LLM 调用数十秒，期间持有用户行共享锁会阻塞并发扣费写操作、触发锁等待超时。长 IO 前 commit 释放锁 + raw UPDATE 替代 SELECT-then-UPDATE。</div>
+        <div class="cv-proj-desc"><b>难点 4：</b>流式响应的完整性——tool_call 参数被拆成增量 delta 直接透传会碎片化，后置护栏/扣费/审计耗时 10~60 秒可能触发 nginx 超时。按 index 聚合 tool_call 增量 + [DONE] 立即下发、后处理转后台任务。</div>
+        <div class="cv-proj-desc"><b>成果：</b>统一治理三类 AI 流量，<span class="cv-metric">42 个 MCP 工具</span>统一过护栏链、落地真实 SSRF 拦截；护栏链缓存从「四表 JOIN」降到「一次缓存读」，锁优化消除并发扣费锁等待；[DONE] 立即下发避免 nginx 超时、tool_call 增量聚合还原完整 JSON；一套检测能力同时服务旁路 + 串联两套形态。</div>
+      </div>
+      <div class="cv-proj">
+        <div class="cv-proj-head"><span class="cv-proj-name">旁路式 AI 应用安全监测系统（插件系统）</span><span class="cv-proj-meta">2025.12 - 2026.04</span></div>
+        <div class="cv-proj-desc"><b>个人职责：</b>系统核心设计与主导开发，独立从 0 到 1 设计并实现可热插拔的护栏插件系统，负责旁路流量解析、插件架构与各安全检测能力的整体落地。</div>
+        <div class="cv-proj-desc"><b>背景：</b>业务方大量 AI 应用接入，但缺乏对 LLM 对话、Agent 工具调用流量的非侵入式安全监测，且检测能力要能随攻击手法快速扩展。</div>
+        <div class="cv-proj-desc"><b>方案：</b>Suricata 探针抓包、Kafka、Worker 插件的旁路监测管道；核心是「可热插拔护栏插件系统」——检测能力做成 FastAPI 服务化插件，支持事件驱动路由（request / response_chunk / tool_call）、订阅式插件、SSE 流式检测与动态滑动窗口（512 字符阈值 + 50 字符重叠防截断）。</div>
+        <div class="cv-proj-desc"><b>难点 1：</b>可热插拔护栏插件方案设计及开发——检测需求随攻击手法不断变化。把插件抽象成「订阅事件 + 声明参数 + 统一执行」基类，配合事件驱动路由和订阅式插件，新增检测维度只需挂一个新插件、不碰主路由。</div>
+        <div class="cv-proj-desc"><b>难点 2：</b>旁路抓包的分片重组与编码修复——TCP 分片乱序 + Zeek <code>\xNN</code> 字节转义导致解析大量失败。设计三段式解析：直接解析、编码修复、缓存等待分片拼接。</div>
+        <div class="cv-proj-desc"><b>难点 3：</b>跨会话 Agent 工具链执行图重建——工具调用散在几十轮多会话，单看一条审计不了。用 Redis 状态化 buffer + 尾部增量提取，把送审 token 从 O(N) 降到 O(1)，再用阅后即焚 + 轨迹签名去重防内存膨胀和重复告警。</div>
+        <div class="cv-proj-desc"><b>难点 4：</b>工具输出投毒的双向污点追踪阻断——工具返回混入「忽略上文」指令/恶意 URL/PII。做三层检测（事件层硬隔离、调度层类型感知路由、结果层投毒检测），递归 AST 只扫叶子值按类型分流。</div>
+        <div class="cv-proj-desc"><b>成果：</b>双向污点追踪全链路 <span class="cv-metric">146.9 微秒</span>、内存增量 <span class="cv-metric">0KB</span>、恶意载荷完整保留（仅 <span class="cv-metric">+54.7%</span> 开销）、128-bit 动态标签逃逸概率 <span class="cv-metric">2 的 -128 次方</span>；PII 检测覆盖 <span class="cv-metric">10 类</span>敏感实体、单次检出 140 个；插件系统被 AIGuard 通过 adapter 复用，一套检测能力服务旁路 + 串联两套形态。</div>
+      </div>
+      <div class="cv-proj">
+        <div class="cv-proj-head"><span class="cv-proj-name">大模型安全测评平台研发项目</span><span class="cv-proj-meta">2025.06 - 2025.09</span></div>
+        <div class="cv-proj-desc"><b>个人职责：</b>主导平台架构设计与技术选型，独立负责后端核心服务、高并发任务调度系统、裁判模型机制与多模型适配，并完成 DevOps 与容器化部署。</div>
+        <div class="cv-proj-desc"><b>背景：</b>大模型上线前必须做安全测评，但传统「单点攻击成功率」评测有四个死结——攻击预算拍脑袋、结果不可比、防御效果说不清、单点数字会误判风险结构。</div>
+        <div class="cv-proj-desc"><b>方案：</b>无状态化测评工作流一次 API 调用完成「模型配置、问题集构建、响应获取、裁判打分」全链路；独立裁判模型对思考/回复分别打分，覆盖内容安全/数据隐私/偏见歧视/鲁棒性；内置 T2I/VLM 标准化代理网关对接多家厂商；FastAPI 异步 + Redis 任务队列 + 线程池。</div>
+        <div class="cv-proj-desc"><b>难点 1：</b>裁判模型输出的稳定性——「打分 + 理由」自由文本常混入 <code>&lt;think&gt;</code> 思考块、标签格式漂移，正则解析失败就误判。我设计思考-回答分离解析 + 清理 + 按维度分级兜底，保证不因格式漂移丢单。</div>
+        <div class="cv-proj-desc"><b>难点 2：</b>异构模型的 reasoning 归一化——不同厂商思考输出格式各异（reasoning_content 字段 / <code>&lt;think&gt;</code> 标签 / 家族标记）。实现统一解析器，按「原生字段、标签、家族规则、fallback」多级降级。</div>
+        <div class="cv-proj-desc"><b>难点 3：</b>上千样例的高并发调度——要并发调多个模型 API 又不能让模型服务过载。用 Redis 任务队列 + 线程池异步化，精确控制并发数。</div>
+        <div class="cv-proj-desc"><b>难点 4：</b>红队攻击预算的科学规划——测多少次才可信又省算力？基于攻击成功率缩放律建模，用少量采样外推完整 ASR@k 曲线。</div>
+        <div class="cv-proj-desc"><b>成果：</b><span class="cv-metric">950 条样例耗时从 9 小时降至 3.5 小时</span>；红队预算仅 <span class="cv-metric">780 次攻击外推 10 万次</span>（省 3 个数量级算力）、同等攻破水平所需攻击次数<span class="cv-metric">提升 1 万倍</span>、单点 ASR@10 降幅 71%/37%、幂律拟合 R 平方 = 0.980；交付四大功能模块 + Docker 容器化部署。</div>
+      </div>
+      <div class="cv-proj">
+        <div class="cv-proj-head"><span class="cv-proj-name">异常账号行为实时检测系统</span><span class="cv-proj-meta">2024.10 - 2025.03</span></div>
+        <div class="cv-proj-desc"><b>个人职责：</b>负责实时检测方案的总体设计与落地，独立设计僵尸账户与频繁操作两条检测链路，解决实时-历史数据关联、异常识别、低延迟高稳定三大问题，保障账户安全与数据防泄露。</div>
+        <div class="cv-proj-desc"><b>背景：</b>浙江省 zfw 一体化应用服务平台存在数据泄漏风险——攻击者利用僵尸账户和异常高频操作窃取数据。传统离线分析无法及时发现和反查内鬼账户，需要在数据泄露发生前实时识别异常账号行为。</div>
+        <div class="cv-proj-desc"><b>方案：</b>基于 Hdfs + Yarn + Flink + Hive + Kafka 搭建实时检测链路，用两条互补通道反查内鬼：僵尸账户检测用 Flink SQL 把实时登录流与历史登录数据做时态表关联、结合弱口令表识别高风险账户；频繁操作识别用 Flink API 按键分区（账号 ID）+ 滑动窗口聚合（9/10 分钟）统计操作频次触发告警。</div>
+        <div class="cv-proj-desc"><b>难点 1：</b>实时流与历史数据的时态关联——僵尸账户检测要把秒级到达的实时登录流和历史登录数据做时态表 join，既要低延迟、又要维表状态一致不丢不重。用 Flink 时态表关联在秒级完成实时-历史对齐。</div>
+        <div class="cv-proj-desc"><b>难点 2：</b>多信号互补的异常识别——单看频次或单看口令都会漏判/误判。用「僵尸账户 = 时态关联 + 弱口令表」「频繁操作 = 按键分区 + 滑动窗口」两条链路互补，最终前 5% 高风险账号经人工验证准确率 <span class="cv-metric">80%</span>。</div>
+        <div class="cv-proj-desc"><b>难点 3：</b>高稳定低延迟——告警要秒级产出、作业要长期稳定。通过 Flink 状态管理与窗口调优，实现连续 2 个月无故障、告警延迟 ≤1 秒。</div>
+        <div class="cv-proj-desc"><b>成果：</b>连续运行 <span class="cv-metric">2 个月无故障</span>、告警延迟 <span class="cv-metric">≤1 秒</span>；上线 2 个月检测异常账号 <span class="cv-metric">400+</span>，前 5% 高风险账号（12 个）经验证准确率 <span class="cv-metric">80%</span>，有效反查内鬼账户、堵住数据泄露源头。</div>
+      </div>
+      <div class="cv-proj">
+        <div class="cv-proj-head"><span class="cv-proj-name">大华人像聚档算法效果验证系统开发</span><span class="cv-proj-meta">2022.07 - 2022.10</span></div>
+        <div class="cv-proj-desc"><b>个人职责：</b>核心开发成员，主导搜档逻辑重构。负责定位搜档量不足的根因、设计并落地倒序合档算法、解决跨天合档的效率瓶颈与数据倾斜/OOM，推动方案验收并验证聚档算法效果。</div>
+        <div class="cv-proj-desc"><b>背景：</b>结构化搜档是聚档算法效果评估的核心巡检指标——通过统计有效主档数量（搜档量）反映聚档与跨天合档质量，是 XX 省厅客户重点关注的验收指标。初期方案未整合跨天合档，搜档率只有 <span class="cv-metric">0.5%</span>（日均 400 万子档仅 2 万有效主档），且要求耗时 ≤30 分钟，改造被同时卡在「准确率」和「效率」两头。</div>
+        <div class="cv-proj-desc"><b>方案：</b>把搜档拆成「按天聚合、跨天合档、有效性验证」三段；针对正序合档平方级关联开销，重新设计倒序合档从时间跨度末端向前合并；基于 Hive 分区表 + Spark SQL 落地，集成大华云库做主档有效性验证（连续 30 天出现 ≥5 次）。</div>
+        <div class="cv-proj-desc"><b>难点 1：</b>跨天合档的「准确率 vs 效率」两难——直接统计搜档率只有 0.5%；补上跨天关联后搜档量提到 <span class="cv-metric">20 万（10 倍）</span>但正序合档关联次数随天数平方增长、耗时骤增到 1.5 小时。改用倒序合档把关联次数降到线性级（30 天仅 29 次关联），耗时压到 <span class="cv-metric">20 分钟</span>。</div>
+        <div class="cv-proj-desc"><b>难点 2：</b>数据倾斜——单主档数据量差异超 <span class="cv-metric">100 倍</span>，直连聚合让个别 task 拖垮作业。用哈希分区 + 动态负载均衡重新分配，任务平均执行时间缩短 <span class="cv-metric">40%</span>。</div>
+        <div class="cv-proj-desc"><b>难点 3：</b>OOM——跨天合档内存峰值打爆 Spark executor。调整内存分配（executor 从 4GB 增至 8GB、并行度调到 300）消除 OOM。</div>
+        <div class="cv-proj-desc"><b>成果：</b>搜档量 <span class="cv-metric">从 2 万提升至 20 万、搜档率从 0.5% 提升至 5%</span>，计算耗时 <span class="cv-metric">1.5 小时降至 20 分钟</span>，满足 ≤30 分钟实时巡检；助力大华聚档算法通过客户验收，在 XX 省全境 <span class="cv-metric">20+ 地市</span>落地推广。</div>
+      </div>
+      <div class="cv-proj">
+        <div class="cv-proj-head"><span class="cv-proj-name">dataquality-agent（DQAgent）</span><span class="cv-proj-meta">2026.10 - 至今</span></div>
+        <div class="cv-proj-desc"><b>个人职责：</b>个人开源项目，独立设计并开发。</div>
+        <div class="cv-proj-desc"><b>简介：</b>将传统基于规则 + 人工的数据治理升级为 LLM 智能体流水线（断言、诊断、修复、人工审批、报告），核心理念「一切都是断言、每个判断都有证据支撑」。运行时只提出方案、不直接执行——高危修复经人工审批，修复计划在克隆数仓上离线验证并计算修复成功率，从不直接改动生产数仓。</div>
+        <div class="cv-proj-desc"><b>链接：</b><a href="https://github.com/wanghesong2019/dataquality-agent">github.com/wanghesong2019/dataquality-agent</a> · 文档 <a href="https://wanghesong2019.github.io/dataquality-agent/">wanghesong2019.github.io/dataquality-agent</a></div>
+      </div>
+    </section>
+
+    <!-- 论文专利 -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">论文专利<span class="en">Publications &amp; Patents</span></h2>
+      <div class="cv-paper">1. Dingkang Wang, Hesong Wang, Fanghui Xiao. <i>An Extended GCD Algorithm for Parametric Univariate Polynomials and Parametric Smith Normal Form.</i> <span class="venue">ISSAC 2020</span>, 442-449.</div>
+      <div class="cv-paper">2. Dingkang Wang, Hesong Wang, Fanghui Xiao. <i>An extended GCRD algorithm for parametric univariate polynomial to parametric Smith form.</i> <span class="venue">Journal of Symbolic Computation</span>, Vol. 115, 2023, 248-265.</div>
+      <div class="cv-paper">3. Hesong Wang. <i>Annotate or Filter? The Redundancy–Rescue Mechanism in LLM Fusion Pipelines.</i> <a class="venue" href="https://openreview.net/forum?id=NyCt5aiavN">ICLR 2027</a>（under review）.</div>
+      <div class="cv-paper" style="margin-top:8px;"><b>专利（发明，10 项）：</b></div>
+      <div class="cv-paper"><b>发明时间：2024-2025</b></div>
+      <ol class="cv-patent">
+        <li>基于逻辑语法树的嵌套条件匹配方法、系统及存储介质</li>
+        <li>日志数据获取方法、装置、设备及存储介质</li>
+        <li>告警数据处理方法、装置、设备及存储介质</li>
+        <li>一种基于实时计算引擎的网络流量日志抓取系统</li>
+      </ol>
+      <div class="cv-paper" style="margin-top:4px;"><b>发明时间：2025-2026</b></div>
+      <ol class="cv-patent" start="5">
+        <li>一种基于旁路网络流量的跨会话 Agent 工具调用执行图重建及任务级安全审计方法及系统</li>
+        <li>一种防御结构扰动与盲目自信的大语言模型动态路由安全评测方法及系统</li>
+        <li>一种基于影子探针盲测与异步解耦监督的大语言模型安全评测闭环校准方法及系统</li>
+        <li>一种基于事务控制与增量归因的 Agent 会话护栏防护防范方法及系统</li>
+        <li>一种基于双向污点追踪的工具输出投毒阻断系统及方法</li>
+        <li>一种基于攻击成功率缩放规律的大模型安全评估与红队预算规划方法</li>
+      </ol>
+    </section>
+  </div>
 </Base>
