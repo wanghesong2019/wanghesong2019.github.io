@@ -3,6 +3,12 @@ import Base from '../layouts/Base.astro';
 
 const projects = [
   {
+    name: 'dataquality-agent',
+    desc: '开源数据质量 Agent：把「规则 + 人工」数据治理升级为 LLM-Agent 流水线（断言→诊断→整改→人工审批→报告），运行时只提案、不直接改生产数仓。',
+    stack: 'Python · LangGraph · FastAPI · DuckDB/PostgreSQL',
+    url: 'https://github.com/wanghesong2019/dataquality-agent',
+  },
+  {
     name: 'claude-trajectory-viewer',
     desc: 'Agent 可观测性工具：驱动 Claude Code 以 headless 模式运行，实时可视化 agent 的每一步——读了什么、改了什么、花了多少钱。',
     stack: 'Python · FastAPI · SSE · 原生 JS',
